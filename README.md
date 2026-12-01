@@ -1,2 +1,2 @@
 # connect_four
-College Connect four coded in Java
+College - Connect four coded in Java
